@@ -20,7 +20,7 @@ export default function LogoCard(props) {
             p={8} 
             
             borderRadius={'50px'}>
-              { props.logos.map((logo) => (
+              { (props.logos ?? []).map((logo) => (
 
                   <Image 
                     key="logo"

@@ -1,7 +1,7 @@
 import React from 'react';
 import Image from 'next/image';
 import playerCard from '/public/logos/player-card.png';
-import { isOpen, onOpen, onClose,Flex, Box, Text, Button,  Modal,
+import { useDisclosure, Flex, Box, Text, Button,  Modal,
     ModalOverlay,
     ModalContent,
     ModalHeader,
@@ -10,6 +10,7 @@ import { isOpen, onOpen, onClose,Flex, Box, Text, Button,  Modal,
     ModalCloseButton, } from '@chakra-ui/react'; 
 
 export default function AnswerModal(props) {
+  const { isOpen, onOpen, onClose } = useDisclosure();
   return (
     <>
         <Button variant="outline" colorScheme="green" onClick={onOpen} >Answer!</Button>

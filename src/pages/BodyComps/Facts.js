@@ -17,7 +17,7 @@ export default function Facts(props) {
         <Box flexWrap="wrap" w="100%" bg="teal.500" display="inline-flex"
               alignItems="center" justifyContent="center" >
           
-                { props.teamLogos.map((logo) => (
+                { (props.teamLogos ?? []).map((logo) => (
                     <Image
                     key="logo"
                     src={logo}

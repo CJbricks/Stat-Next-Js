@@ -22,6 +22,7 @@ import { BiMenu } from 'react-icons/bi'
 
 export default function Navbar() {
   const { isOpen, onOpen, onClose } = useDisclosure();
+  const menuHoverBg = useColorModeValue('gray.500', 'gray.500');
   const botPressUrl = 'https://mediafiles.botpress.cloud/6adda225-9751-4969-be00-30b5847e64f0/webchat/bot.html'
 
   return (
@@ -141,7 +142,7 @@ export default function Navbar() {
                     _hover={{
                    textDecoration: 'none',
               
-                   bg: useColorModeValue('gray.500', 'gray.500'),
+                   bg: menuHoverBg,
                  }}>Home</Link>
 
             <Link 
@@ -152,7 +153,7 @@ export default function Navbar() {
                     _hover={{
                    textDecoration: 'none',
                    
-                   bg: useColorModeValue('gray.500', 'gray.500'),
+                   bg: menuHoverBg,
                  }}>Rules</Link>
             <Link 
               href={botPressUrl}
@@ -161,7 +162,7 @@ export default function Navbar() {
                rounded={'full'}
                _hover={{
                  textDecoration: 'none',
-                 bg: useColorModeValue('gray.500', 'gray.500'),
+                 bg: menuHoverBg,
                }}>RefBot</Link>
 
 

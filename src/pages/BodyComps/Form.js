@@ -213,12 +213,11 @@ export default function Form() {
                   <Box m={8} color="#0B0E3F">
                     <VStack spacing={5}>
                       <FormControl id="name">
-                        <FormLabel>Player's Name</FormLabel>
+                        <FormLabel>Player&apos;s Name</FormLabel>
                         <InputGroup borderColor="#E0E1E7">
-                          <InputLeftElement
-                            pointerEvents="none"
-                            children={<BsPerson color="gray.800" />}
-                          />
+                          <InputLeftElement pointerEvents="none">
+                            <BsPerson color="gray.800" />
+                          </InputLeftElement>
                           <Input type="text" size="md"
                           onChange={(e) => {
                             setGuess(e.target.value)
